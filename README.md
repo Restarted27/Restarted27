@@ -27,11 +27,9 @@ A floating Spotify mini-player styled after Nothing hardware: dot-matrix letteri
 `Python` · `GTK4 + cairo` · `MPRIS / D-Bus` · `Windows media controls` · `Spotify Web API`
 
 ### JukesWallet
-A pixel-art RPG for personal finance on Android. Spending on wants hurts your hero, saving heals them and builds your village. Transactions sync from Revolut through open banking, with budgets, a daily allowance and payday built in.
+A personal finance app for Android that turns budgeting into a game. Still in development.
 
-<img src="assets/jukeswallet.png" width="100%" alt="JukesWallet screens: hero creation, village, adventure log, ledger, hero stats and knocked-out state (sample data)">
-
-`Kotlin` · `Jetpack Compose` · `Room` · `Enable Banking` · `screenshot tests`
+`Kotlin` · `Jetpack Compose`
 
 ### Jukes Home
 A self-hosted smart-home app on top of Home Assistant, for phones, the TV and an Android wrapper that updates itself. Lights by room, scenes, Spotify on the TV, a photo screensaver and local voice control with a wake word. Nothing is exposed to the internet.
