@@ -7,13 +7,16 @@
 
 I build software that replaces paper and busywork, and I like it to feel finished: clean, quiet and fast.
 
-- **At work:** building a full-stack traceability system for a major steel fabricator, replacing paper-based tracking from the shop floor to reporting.
+- **At work:** building an IIS web app for a major steel fabricator, with a load scheduler, a move from paper systems to digital, a digital auditing system and a fire simulation preview in the browser.
 - **Learning:** SharePoint and the Microsoft Power Platform.
 - **On the side:** a self-hosted smart home, a finance game, desktop tooling on Linux, video editing in Premiere Pro and animation in Blender.
 
 ## Selected builds
 
 Most of these live in private repos. Here's what they look like.
+
+> [!NOTE]
+> All screenshots are development images and are subject to change.
 
 ### Spotify Island
 A floating Spotify mini-player styled after Nothing hardware: dot-matrix lettering, a dot visualiser and one red accent. It docks to any screen edge, hides when you shake it and expands on hover. Runs on Windows, and on Linux (Hyprland), where it draws on the GPU at 60 fps.
