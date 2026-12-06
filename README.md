@@ -3,12 +3,7 @@
   <img src="assets/header-light.svg" width="100%" alt="Restarted% · JJukes · apps, tools, desktops">
 </picture>
 
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/title-about-dark.svg">
-  <img src="assets/title-about-light.svg" height="22" alt="About">
-</picture>
+## About
 
 I build software that replaces paper and busywork, and I like it to feel finished: clean, quiet and fast.
 
@@ -16,12 +11,7 @@ I build software that replaces paper and busywork, and I like it to feel finishe
 - **Learning:** SharePoint and the Microsoft Power Platform.
 - **On the side:** a self-hosted smart home, a finance game, desktop tooling on Linux, video editing in Premiere Pro and animation in Blender.
 
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/title-builds-dark.svg">
-  <img src="assets/title-builds-light.svg" height="22" alt="Selected builds">
-</picture>
+## Selected builds
 
 Most of these live in private repos. Here's what they look like.
 
@@ -83,12 +73,7 @@ My Arch Linux desktop (Omarchy on Hyprland), rebuilt in QML: one bubble per bar 
 - **Jukes-Bot**: a Discord bot for the Restarted% server. `JavaScript`
 - **MC-Server**: world backups for a Minecraft server with Rust-style map wipes.
 
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/title-toolbox-dark.svg">
-  <img src="assets/title-toolbox-light.svg" height="22" alt="Toolbox">
-</picture>
+## Toolbox
 
 <p>
   <img src="https://img.shields.io/badge/Python-0d0d0d?style=for-the-badge&logo=python&logoColor=white" alt="Python">
@@ -108,11 +93,8 @@ My Arch Linux desktop (Omarchy on Hyprland), rebuilt in QML: one bubble per bar 
   <img src="https://img.shields.io/badge/Premiere_Pro-0d0d0d?style=for-the-badge" alt="Premiere Pro">
 </p>
 
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/title-contact-dark.svg">
-  <img src="assets/title-contact-light.svg" height="22" alt="Contact">
-</picture>
+## Contact
 
 Email **jamesjuksie+git@gmail.com** · X [@Restarted27](https://x.com/Restarted27)
+
+<sub>Header set in OPPO Sans.</sub>
