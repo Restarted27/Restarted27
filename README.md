@@ -69,7 +69,6 @@ My Arch Linux desktop (Omarchy on Hyprland), rebuilt in QML: one bubble per bar 
 `QML / Quickshell` · `Hyprland` · `Bash` · `Python`
 
 ### Also built
-- **LootRoll**: a Fabric mod for Minecraft where naturally generated chests open as a slot machine, with rarity tiers and per-player loot. `Java` · `Fabric`
 - **QRProject**: a QR scanner and label printer for tracking and sorting steel. `Python`
 - **Jukes-Bot**: a Discord bot for the Restarted% server. `JavaScript`
 - **MC-Server**: world backups for a Minecraft server with Rust-style map wipes.
